@@ -1,0 +1,1 @@
+const grupal = ["Pablo","Morales","Daniel"]
